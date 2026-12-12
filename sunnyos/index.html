@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny OS</title>
+<style>
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+#app { position: absolute; inset: 0; }
+#screen { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; font: 20px sans-serif; background: #000; user-select: none; }
+#screen.ready { cursor: pointer; background: rgba(0, 0, 0, 0.7); }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="screen">読み込み中…</div>
+<script src="https://cdn.jsdelivr.net/npm/@turbowarp/packager@3.13.0/dist/scaffolding/scaffolding-full.js"></script>
+<script src="../player.js" data-sb3="../SunnyOS.sb3" data-room="uwa-sunnyos"></script>
+</body>
+</html>
